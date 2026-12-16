@@ -4,8 +4,8 @@
 > 3인 팀 프로젝트에서 **GUI / 원격제어 파트**를 맡았습니다.
 
 <p align="center">
-  <img src="images/gui_fire_demo.gif" width="49%" alt="화재 경고 확인 후 순찰이 재개되는 관제 GUI 시연"/>
-  <img src="images/robot_patrol.jpg" width="49%" alt="순찰 코스를 주행 중인 TurtleBot3"/>
+  <img src="images/gui_fire_demo.gif" width="63%" alt="화재 경고 확인 후 순찰이 재개되는 관제 GUI 시연"/>
+  <img src="images/robot_patrol.jpg" width="34%" alt="순찰 코스를 주행 중인 TurtleBot3"/>
 </p>
 <p align="center"><sub>왼쪽: 화재 경고 확인 → 순찰 재개 시연 (상태 LED 적색 → 청색) · 오른쪽: 테스트 코스를 순찰 중인 TurtleBot3</sub></p>
 
